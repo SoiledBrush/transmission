@@ -17,7 +17,7 @@ concurrency:
 
 env:
   IMAGE: ghcr.io/soiledbrush/transmission-linuxserver
-  SOURCE_REVISION: 43751110c224b8ca2f7b0b674267539a548ce613
+  SOURCE_REVISION: 11b95396efe9ea9a6cba626ab34cc44b334b6b5e
 
 jobs:
   build:
